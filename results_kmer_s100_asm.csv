@@ -1,0 +1,5 @@
+drug,model,features,VME_cv,VME_asia,dVME,dVME_CI,H1_supported,ME_cv,ME_asia,R_missed_asia
+ciprofloxacin,L1-LR,kmer,0.122,0.033,-0.089,"[-0.139, -0.044]",False,0.149,0.238,4/121
+ciprofloxacin,RF,kmer,0.088,0.041,-0.046,"[-0.100, -0.000]",False,0.208,0.476,5/121
+meropenem,L1-LR,kmer,0.178,0.107,-0.071,"[-0.174, 0.041]",False,0.075,0.143,11/103
+meropenem,RF,kmer,0.254,0.126,-0.128,"[-0.261, 0.020]",False,0.075,0.2,13/103

@@ -1,0 +1,9 @@
+drug,features,model,AUROC_cv,AUROC_asia,dAUROC,dAUROC_CI,VME_cv,VME_asia,dVME
+ciprofloxacin,curated,L1-LR,0.944,0.952,0.008,"[-0.052, 0.053]",0.108,0.0,-0.108
+ciprofloxacin,curated,RF,0.956,0.98,0.024,"[-0.005, 0.049]",0.075,0.033,-0.042
+meropenem,curated,L1-LR,0.914,0.967,0.053,"[0.013, 0.092]",0.152,0.165,0.013
+meropenem,curated,RF,0.92,0.956,0.037,"[-0.013, 0.079]",0.241,0.165,-0.076
+ciprofloxacin,kmer_s100,L1-LR,0.914,0.963,0.049,"[-0.002, 0.094]",0.122,0.033,-0.089
+ciprofloxacin,kmer_s100,RF,0.932,0.958,0.026,"[-0.011, 0.065]",0.088,0.041,-0.046
+meropenem,kmer_s100,L1-LR,0.918,0.942,0.024,"[-0.044, 0.078]",0.178,0.107,-0.071
+meropenem,kmer_s100,RF,0.922,0.922,-0.0,"[-0.071, 0.051]",0.254,0.126,-0.128

@@ -1,0 +1,17 @@
+drug,features,model,Asian isolates in,n_resistant,missed,VME
+ciprofloxacin,curated,L1-LR,shared lineage,96,0,0.0
+ciprofloxacin,curated,L1-LR,novel lineage,25,0,0.0
+ciprofloxacin,curated,RF,shared lineage,96,2,0.021
+ciprofloxacin,curated,RF,novel lineage,25,2,0.08
+ciprofloxacin,kmer_s100,L1-LR,shared lineage,96,3,0.031
+ciprofloxacin,kmer_s100,L1-LR,novel lineage,25,1,0.04
+ciprofloxacin,kmer_s100,RF,shared lineage,96,3,0.031
+ciprofloxacin,kmer_s100,RF,novel lineage,25,2,0.08
+meropenem,curated,L1-LR,shared lineage,83,12,0.145
+meropenem,curated,L1-LR,novel lineage,20,5,0.25
+meropenem,curated,RF,shared lineage,83,12,0.145
+meropenem,curated,RF,novel lineage,20,5,0.25
+meropenem,kmer_s100,L1-LR,shared lineage,83,8,0.096
+meropenem,kmer_s100,L1-LR,novel lineage,20,3,0.15
+meropenem,kmer_s100,RF,shared lineage,83,9,0.108
+meropenem,kmer_s100,RF,novel lineage,20,4,0.2

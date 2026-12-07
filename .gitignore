@@ -1,0 +1,11 @@
+.qodo/
+sketches/
+sketches_huinet/
+*.pkl
+*.tar
+*.tar.gz
+*.xlsx
+handoff*
+milestone_pipeline*
+related_work_optional.tex
+github-recovery-codes.txt

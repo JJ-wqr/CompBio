@@ -1,0 +1,9 @@
+drug,model,HuiNet isolates in,n_resistant,missed,VME
+ciprofloxacin,L1-LR,shared lineage,807,195,0.242
+ciprofloxacin,L1-LR,novel lineage,265,94,0.355
+ciprofloxacin,RF,shared lineage,807,156,0.193
+ciprofloxacin,RF,novel lineage,265,69,0.26
+meropenem,L1-LR,shared lineage,117,28,0.239
+meropenem,L1-LR,novel lineage,18,11,0.611
+meropenem,RF,shared lineage,117,35,0.299
+meropenem,RF,novel lineage,18,13,0.722
